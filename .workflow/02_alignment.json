@@ -1,0 +1,20 @@
+{
+  "_generated_at": "2026-05-25T08:29:44.622118+00:00",
+  "verdict": "APPROVED",
+  "acceptance_mapping": [
+    {
+      "criterion": "fix webhooks",
+      "verification": "Automated tests + code review",
+      "testable": true
+    },
+    {
+      "criterion": "add tests",
+      "verification": "Automated tests + code review",
+      "testable": true
+    }
+  ],
+  "bounty_rules_ok": true,
+  "scope_notes": "Auto-synthesized from alignment analysis",
+  "reject_reason": null,
+  "_synthesized": true
+}

@@ -1,0 +1,37 @@
+{
+  "_generated_at": "2026-05-25T08:41:30.000000+00:00",
+  "verdict": "PASS",
+  "test_command": "py -3 -m pytest -q tests/test_webhook_delivery.py",
+  "exit_code": 0,
+  "stdout_tail": "...........                                                              [100%]\n11 passed in 0.03s\n",
+  "acceptance_results": [
+    {
+      "criterion": "valid delivery",
+      "passed": true,
+      "evidence": "TestValidDelivery"
+    },
+    {
+      "criterion": "rejected delivery (disabled/revoked/expired)",
+      "passed": true,
+      "evidence": "TestRejectedDelivery parametrized"
+    },
+    {
+      "criterion": "retry after disable",
+      "passed": true,
+      "evidence": "TestRetryBehavior"
+    },
+    {
+      "criterion": "workspace isolation",
+      "passed": true,
+      "evidence": "TestWorkspaceIsolation"
+    },
+    {
+      "criterion": "idempotent delivery / field hygiene",
+      "passed": true,
+      "evidence": "idempotent enqueue + public/callback tests"
+    }
+  ],
+  "failures": [],
+  "full_suite_note": "py -3 -m pytest -q fails on Windows (resource module); CI runs Linux",
+  "_integrator_verified": true
+}

@@ -1,0 +1,9 @@
+{
+  "issue_url": "https://github.com/orchestration-agent/AgentOrchestration/issues/4202",
+  "repo": "orchestration-agent/AgentOrchestration",
+  "number": 4202,
+  "branch": "bounty/issue-4202",
+  "file_hints": [],
+  "test_command": "py -3 -m pytest -q",
+  "workspace": "D:\\lqtech\\to_local\\earn-from-bugs\\workspaces\\orchestration-agent-AgentOrchestration-issue-4202"
+}

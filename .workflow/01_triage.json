@@ -1,0 +1,18 @@
+{
+  "_generated_at": "2026-05-25T08:26:54.866741+00:00",
+  "verdict": "READY",
+  "summary": "Acting as Triage Analyst: gathering bounty context and the issue scope from the repo.",
+  "repro_steps": [
+    "See issue body and comments"
+  ],
+  "expected_behavior": "Behavior described in issue acceptance criteria",
+  "observed_behavior": "Current behavior violates expected behavior per issue",
+  "affected_files": [],
+  "acceptance_criteria": [
+    "fix webhooks",
+    "add tests"
+  ],
+  "risk_level": "medium",
+  "blockers": [],
+  "_synthesized": true
+}
